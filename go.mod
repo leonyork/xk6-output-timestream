@@ -8,7 +8,7 @@ tool go.k6.io/xk6/cmd/xk6
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.49.0
-	github.com/aws/aws-sdk-go-v2/config v1.33.25
+	github.com/aws/aws-sdk-go-v2/config v1.33.26
 	github.com/aws/aws-sdk-go-v2/service/timestreamwrite v1.45.9
 	github.com/mstoykov/envconfig v1.5.0
 	github.com/sirupsen/logrus v1.10.2
